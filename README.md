@@ -130,3 +130,4 @@ The application follows a layered architecture:
 
 \[GitHub Repository](https://github.com/haris-p-dev/MediQueue)
 
+# MediQueue

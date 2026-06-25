@@ -1,7 +1,7 @@
 \# MediQueue
 
 
-
+📌 Project Status: Temporarily paused. Main focus has shifted to a time-sensitive seminar project. Updates will resume soon.
 MediQueue is a backend application for managing medical appointments between doctors and patients. It is designed to simulate a real-world scheduling system, focusing on clean architecture, secure access, and scalable API design.
 
 
